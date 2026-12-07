@@ -6,14 +6,12 @@ This is an esp32 infrared camera that has a screen and acts like a monocular nig
 
 This is a KiCad render of how the wiring should look like, everything is connected by the green lines and the components(labelled clearly) are represented through pins, e.g. conn01x02 pins
 
-
-Part,Qty,Unit Price (USD),Total (USD),Link
-Waveshare ESP32-S3-LCD-2 (2.0in Display + ESP32-S3R8),1,15.14,15.14,https://aliexpress.com
-OV5640 24-Pin DVP Camera Module (M12 Mount),1,12.48,12.48,https://aliexpress.com
-Starlight 8mm F1.2 5MP NoIR M12 Lens,1,4.91,4.91,https://aliexpress.com
-D42 F50 Biconvex Eyepiece Magnifying Lens,1,5.98,5.98,https://aliexpress.com
-850nm IR LED Illuminator Board (12V),1,3.02,3.02,https://aliexpress.com
-MT3608 USB-C 5V-to-12V Step-Up Boost Module,1,1.14,1.14,https://aliexpress.com
-Male-to-Male Jumper Wires,1,1.52,1.52,https://aliexpress.com
-SPST Toggle Switch + USB-C Powerbank + Cardboard Housing,1,0.00,0.00,Already owned / sourced locally
-Total,,44.19,44.19,
+Parts(incl components not in schematics),,,Qty,Price(USD),,,Link
+,,,,,,,
+Esp_Wavshare,,,1,15.14,,,https://www.aliexpress.com/item/1005009823905285.html?spm=a2g0o.cart.0.0.2f0838daqbTvGs&mp=1&pdp_npi=6%40dis%21SGD%21SGD+21.76%21SGD+19.58%21%21SGD+19.58%21%21%21%402101737817966609826398015e0d28%2112000050284819275%21ct%21SG%216710596671%21%211%210%21
+MT3608_5Vto12V-boost,,,1,1.14,,,https://www.aliexpress.com/item/1005010621834245.html?spm=a2g0o.cart.0.0.2f0838daqbTvGs&mp=1&pdp_npi=6%40dis%21SGD%21SGD+3.77%21SGD+1.48%21%21SGD+1.48%21%21%21%402101737817966609826398015e0d28%2112000053002825074%21ct%21SG%216710596671%21%211%210%21
+850nm_IRLED(12V),,,1,3.02,,,https://www.aliexpress.com/item/32785169294.html?spm=a2g0o.cart.0.0.2f0838daqbTvGs&mp=1&pdp_npi=6%40dis%21SGD%21SGD+4.54%21SGD+3.91%21%21SGD+3.91%21%21%21%402101737817966609826398015e0d28%2163358461522%21ct%21SG%216710596671%21%211%210%21
+OV5640,,,1,12.48,,,https://www.aliexpress.com/item/1005013088236332.html?spm=a2g0o.cart.0.0.2f0838daqbTvGs&mp=1&pdp_npi=6%40dis%21SGD%21SGD+22.08%21SGD+16.14%21%21SGD+15.86%21%21%21%402101737817966609826398015e0d28%2112000060192793853%21ct%21SG%216710596671%21%211%210%21
+Starlight 8mm noIR filter lens,,,1,4.91,,,https://www.aliexpress.com/item/1005012175557602.html?spm=a2g0o.cart.0.0.39f638daoQhvbA&mp=1&pdp_npi=6%40dis%21SGD%21SGD+6.94%21SGD+6.35%21%21SGD+6.35%21%21%21%402101528c17966637279041684e10e3%2112000057706932275%21ct%21SG%216710596671%21%211%210%21
+Male to Male jumper wires,,,1,1.52,,,https://www.aliexpress.com/item/1005006205169394.html?spm=a2g0o.cart.0.0.39f638daoQhvbA&mp=1&pdp_npi=6%40dis%21SGD%21SGD+6.48%21SGD+1.97%21%21SGD+1.97%21%21%21%40210178d717966638580092134e0fd8%2112000036267230288%21ct%21SG%216710596671%21%211%210%21
+D42 F50 biconvex lens,,,1,5.98,,,https://www.aliexpress.com/item/1005012448335118.html?spm=a2g0o.productlist.main.1.64603a0epe8xJD&algo_pvid=74e9956b-79b8-4cd9-97d0-b6cd4ff85499&algo_exp_id=74e9956b-79b8-4cd9-97d0-b6cd4ff85499-0&pdp_ext_f=%7B%22order%22%3A%2266%22%2C%22eval%22%3A%221%22%2C%22fromPage%22%3A%22search%22%7D&pdp_npi=6%40dis%21SGD%2115.81%211.48%21%21%2177.79%217.30%21%400b14ce1917966647060001383e0f3d%2112000058428398590%21sea%21SG%216710596671%21X%211%210%21n_tag%3A-29910%3Bd%3A140a0226%3Bm03_new_user%3A-29895%3BpisId%3A5000000222015526&curPageLogUid=bisU2ehxSwml&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A1005012448335118%7C_p_origin_prod%3A
