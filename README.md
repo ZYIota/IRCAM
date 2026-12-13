@@ -1,5 +1,5 @@
 # IRCAM
-This is an esp32 infrared camera that has a screen and acts like a monocular night vision
+This is an esp32 infrared camera that has a screen. It is shaped like a monocular night-vision goggle. (pls read the bottom for stuff to take note)
 
 
 ![](Screenshot%202026-12-08%20002750.png)
@@ -19,4 +19,31 @@ This is a KiCad render of how the wiring should look like, everything is connect
 
 
 
-The extra biconvex lens is used to allow the device to be used as a mono NVG goggle so the eye can focus on the screen despite the enclosed distance. The main cover for all components would be made of cardboard so housing materials (cardboard) is not in the BOM (Bill Of Materials)
+The extra biconvex lens is used to allow the device to be used as a mono NVG goggle so the eye can focus on the screen despite the enclosed distance. The main cover for all components would be 3d printed which is not in the BOM (Bill Of Materials). Hence, 3d printing material will be excluded in the BOM, and PLA will be used for the 3d compartment
+
+
+
+
+![](images/Screenshot%202026-12-13%20202522.png)
+
+This is the cover that is supposed to be placed on the main body (picture below), it is the same thickness at 3mm, so after all electronic components are assembled, then glue them shut (superglue or other strong adhesives). This is important to keep the electronics in and prevent external light from getting in which ruins the quality of the device.
+
+![](Screenshot%202026-12-13%20202550.png)
+
+This is the main body, it has a long rectangular hole to fit 2 USB-C plugs, that power thee ESP32, cameras, screen etc and the infrared lights that illuminate the dark since the camera still requires a light source which in this case is 850nm light. There is a raised bump inside to guide the screen to the perfect distance from the lens.
+
+![](Screenshot%202026-12-13%20202609.png)
+
+This is the frontal view, the outer tube is to contain the infrared lights, the rectangular 4mmx4mm hole is for the infrared light cables which is attached to the MT3608 step-up boost converter (5V to 12V) inside the main body. The internal tube is to prevent the exterior infrared lights from bouncing inside the outer tube which creates too much visual glare
+
+
+
+Things to take note:
+
+-To reduce glare and lighting clutter in case outside light were to enter, use black filament to print or line the inside with black paper on the inside.
+-Power source requires 2 USB-C cables 
+-Make sure to test before gluing the device shut
+-This is meant for people who have -6.00 myopia hence the D42 F50 lens, pls switch lens for different vision like D42 F38 for normal vision
+
+
+
