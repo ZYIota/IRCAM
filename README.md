@@ -40,6 +40,9 @@ This is the main body, it has a long rectangular hole to fit 2 USB-C plugs, that
 This is the frontal view, the outer tube is to contain the infrared lights, the rectangular 4mmx4mm hole is for the infrared light cables which is attached to the MT3608 step-up boost converter (5V to 12V) inside the main body. The internal tube is to prevent the exterior infrared lights from bouncing inside the outer tube which creates too much visual glare
 
 
+3D model link (Onshape): https://cad.onshape.com/documents/4f80ab471cd900dc08c0740b/w/b20124748019e2b5f2f17948/e/fdd4750fc37ee1d332bd7cbc?renderMode=0&uiState=6b1e9ce717b07f3cd7043284
+
+
 
 Things to take note:
 
