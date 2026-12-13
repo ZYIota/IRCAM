@@ -44,6 +44,7 @@ Things to take note:
 -Power source requires 2 USB-C cables 
 -Make sure to test before gluing the device shut
 -This is meant for people who have -6.00 myopia hence the D42 F50 lens, pls switch lens for different vision like D42 F38 for normal vision
+-Filament is excluded from BOM as any PLA works e.g. BambuLab PLA Basic black (preferably black) (which I already own)
 
 
 
