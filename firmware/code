@@ -1,0 +1,50 @@
+#include <Arduino.h>
+#include "esp_camera.h"
+#include <SPI.h>
+#include <Adafruit_GFX.h>
+#include <Adafruit_ST7789.h>
+
+Adafruit_ST7789 tft = Adafruit_ST7789(45, 42, 38, 39, -1);
+
+void setup() {
+  pinMode(1, OUTPUT);
+  analogWrite(1, 90); // Dim backlight (~35%) so it doesn't blind your eye
+
+  tft.init(240, 320);
+  tft.setRotation(3);
+  tft.setSPISpeed(80000000);
+
+  camera_config_t config = {
+    .pin_pwdn = 17, .pin_reset = -1, .pin_xclk = 8,
+    .pin_sccb_sda = 21, .pin_sccb_scl = 16,
+    .pin_d7 = 2, .pin_d6 = 7, .pin_d5 = 10, .pin_d4 = 14,
+    .pin_d3 = 11, .pin_d2 = 15, .pin_d1 = 13, .pin_d0 = 12,
+    .pin_vsync = 6, .pin_href = 4, .pin_pclk = 9,
+    .xclk_freq_hz = 20000000,
+    .ledc_timer = LEDC_TIMER_0, .ledc_channel = LEDC_CHANNEL_0,
+    .pixel_format = PIXFORMAT_RGB565,
+    .frame_size = FRAMESIZE_QVGA,
+    .fb_count = 2, .fb_location = CAMERA_FB_IN_PSRAM,
+    .grab_mode = CAMERA_GRAB_LATEST
+  };
+
+  esp_camera_init(&config);
+
+  sensor_t *s = esp_camera_sensor_get();
+  s->set_aec2(s, 1);
+  s->set_gainceiling(s, GAINCEILING_16X);
+  s->set_saturation(s, -2); // Pure Black & White (White Phosphor)
+}
+
+void loop() {
+  camera_fb_t *fb = esp_camera_fb_get();
+  if (!fb) return;
+
+  uint16_t *px = (uint16_t *)fb->buf;
+  for (size_t i = 0; i < fb->width * fb->height; i++) {
+    px[i] = (px[i] >> 8) | (px[i] << 8);
+  }
+
+  tft.drawRGBBitmap(0, 0, px, fb->width, fb->height);
+  esp_camera_fb_return(fb);
+}
