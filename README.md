@@ -13,6 +13,8 @@ Features:
 4. Instant auto-boot White Phosphor display: Once the firmware is uploaded, plugging in power into the device will automatically boot the screen into black-and-white (White Phosphor) mode with the backlight dimmed to 35% so it doesn't blind the eye in the dark.
 5. Dual USB-C power ports: The two side-by-side USB-C cutouts allow a powerbank to power the ESP32/screen and the 12V IR boost board separately, so can unplug the IR light anytime while keeping the screen running.
 
+   
+
 
 
 
@@ -38,6 +40,8 @@ Features:
 The extra biconvex lens (outside of wiring) is used to allow the device to be used as a mono NVG goggle so the eye can focus on the screen despite the enclosed distance. The main cover for all components would be 3d printed which is not in the BOM (Bill Of Materials). Hence, 3d printing material will be excluded in the BOM, and PLA will be used for the 3d compartment
 
 
+
+
 Wiring:
 
 ![](renders/Screenshot%202026-12-08%20002750.png)
@@ -45,9 +49,11 @@ Wiring:
 This is a KiCad render of how the wiring should look like, everything is connected by the green lines and the components(labelled clearly) are represented through pins, e.g. conn01x02 pins
 
 
+
+
 3D MODELS:
 
-You can view and inspect the full editable 3D model directly on Onshape, and all exported .step files are saved inside the /3d files/ folder. The enclosure will be (preferbly) 3D printed in black PLA (using filament I already own, so it is excluded from the BOM).
+You can view and inspect the full editable 3D model directly on Onshape, and all exported .step files are saved inside the /3d files/ folder. The enclosure will be (preferbly) 3D printed in black PLA (using filament I already own, so it is excluded from the BOM). The housing can technically not need a 3d printed case, as cardboard also works(precision will be harder to achieve)
 
 3D model link (Onshape): https://cad.onshape.com/documents/4f80ab471cd900dc08c0740b/w/b20124748019e2b5f2f17948/e/fdd4750fc37ee1d332bd7cbc?renderMode=0&uiState=6b1e9ce717b07f3cd7043284
 
