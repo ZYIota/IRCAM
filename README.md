@@ -40,7 +40,7 @@ The extra biconvex lens (outside of wiring) is used to allow the device to be us
 
 Wiring:
 
-![](Screenshot%202026-12-08%20002750.png)
+![](renders/Screenshot%202026-12-08%20002750.png)
 
 This is a KiCad render of how the wiring should look like, everything is connected by the green lines and the components(labelled clearly) are represented through pins, e.g. conn01x02 pins
 
@@ -53,15 +53,15 @@ You can view and inspect the full editable 3D model directly on Onshape, and all
 
 
 
-![](images/Screenshot%202026-12-13%20202522.png)
+![](renders/Screenshot%202026-12-13%20202522.png)
 
 This is the cover that is supposed to be placed on the main body (picture below), it is the same thickness at 3mm, so after all electronic components are assembled, then glue them shut (superglue or other strong adhesives). This is important to keep the electronics in and prevent external light from getting in which ruins the quality of the device.
 
-![](Screenshot%202026-12-13%20202550.png)
+![](renders/Screenshot%202026-12-13%20202550.png)
 
 The main housing has a side cutout wide enough for two USB-C plugs to power the microcontroller and the IR illuminator. Inside the body, there is a raised bar positioned 3.85 cm from the eyepiece pocket to hold the 2.0" display at the right focal distance for my -6.00D right eye (to provide a reference to place).
 
-![](Screenshot%202026-12-13%20202609.png)
+![](renders/Screenshot%202026-12-13%20202609.png)
 
 This is the frontal view, the outer tube is to contain the infrared lights, the rectangular 4mmx4mm hole is for the infrared light cables which is attached to the MT3608 step-up boost converter (5V to 12V) inside the main body. The internal tube is to prevent the exterior infrared lights from bouncing inside the outer tube which creates too much visual glare
 
